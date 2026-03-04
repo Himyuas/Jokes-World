@@ -1,0 +1,53 @@
+:root {
+  --primary-color: #d2d2d2;
+  --bg-color: rgb(71, 71, 63);
+}
+
+body {
+  background-color: var(--bg-color);
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.container {
+  margin-top: 20px;
+  color: var(--primary-color);
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.jokes-container {
+  margin-top: 6rem;
+}
+
+p {
+  font-size: 1.25rem;
+}
+
+.hidden {
+  display: none;
+}
+
+p#setup {
+  color: chocolate;
+}
+
+button.load-btn {
+  padding: 10px 15px;
+  border: 1px solid var(--primary-color);
+  border-radius: 25px;
+  background-color: transparent;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  font-size: 1rem;
+}
+
+button.load-btn:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
